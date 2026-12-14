@@ -80,7 +80,7 @@ Beide processen doen mee aan het tailnet zonder Tailscale daemon. Tunnels lopen 
 
 Vind je Bolttunnel nuttig? Help de ontwikkeling met een kleine donatie — elke koffie telt! ☕
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/contestpusher)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/pe5jw)
 
 ## Licentie
 
